@@ -1750,6 +1750,13 @@
       "source": "Nutlope/hallmark",
       "sourceType": "github"
     },
+    "hand-drawn-diagrams": {
+      "commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+      "computedHash": "9be6d22b69204a09ad9b0b5b233b75c70b4a34ae4b29db724d25d82f1e4280cc",
+      "skillPath": "skills/hand-drawn-diagrams/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
     "handoff": {
       "computedHash": "",
       "skillPath": "plugin/skills/handoff/SKILL.md",
@@ -2540,6 +2547,13 @@
       "computedHash": "",
       "skillPath": "pm-marketing-growth/skills/north-star-metric/SKILL.md",
       "source": "phuryn/pm-skills",
+      "sourceType": "github"
+    },
+    "nothing-design": {
+      "commit": "6bec3c79022db860c739531e1c3bcecef3922d89",
+      "computedHash": "7442553585684399762f430ab00ce57b348e90a3ea99b62bbd4c194db97d8d84",
+      "skillPath": "nothing-design/SKILL.md",
+      "source": "dominikmartn/nothing-design-skill",
       "sourceType": "github"
     },
     "nutrient-document-processing": {
