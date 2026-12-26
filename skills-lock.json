@@ -3452,6 +3452,202 @@
       "source": "affaan-m/everything-claude-code",
       "sourceType": "github"
     },
+    "solidcraft-agent-tools": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "674f74d8a9dddf85b383dda1842cc1b207c320b896bbbf43a7622a9e02bdab20",
+      "skillPath": ".agents/skills/solidcraft-agent-tools/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-babysit-pr": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "5599f20c0507d43ef5c11bb1c08ead8182369712fb472882d0988fe6fd5152fb",
+      "skillPath": ".agents/skills/solidcraft-babysit-pr/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-checking": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "8a4ed68694f828de1f76d5ade4dccc99f4729a69d7ee5e5406bc18b6d49c9836",
+      "skillPath": "skills/solidcraft-checking/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-commands": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "b970aae0a104c30809d564066f6ba0edd5def0e7e14deb05fa92f3d8b30eac36",
+      "skillPath": ".agents/skills/solidcraft-commands/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-contributing": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "2b52ac92bd52066ed4b8287024f38c1ccb961e6d8ed10ed3d1813de6f39356d2",
+      "skillPath": ".agents/skills/solidcraft-contributing/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-crash-safety": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "74dcc7ae3688da21893453d8f7264fd05783d61165e213e68006553c6346ed7b",
+      "skillPath": ".agents/skills/solidcraft-crash-safety/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-editing": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "689fc50999026ead5f5c132372cb65dd0b3c5e7a23491254fc29f7c512786029",
+      "skillPath": "skills/solidcraft-editing/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-file-formats": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "82330d303b44cae4d92fd06a9f144e6bfbb82938010236177aed421fc59d5389",
+      "skillPath": ".agents/skills/solidcraft-file-formats/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-file-pr": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "82e4cf31448bcaf0aa76c28bbc74f49bde816f4e5a4f9215f727397e5d18bec3",
+      "skillPath": ".agents/skills/solidcraft-file-pr/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-full-stop": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "f4ca2cbf4f3f1271796b891f9710ad91d014e6565f13f40455b712763ca3b88d",
+      "skillPath": ".agents/skills/solidcraft-full-stop/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-ground-rules": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "4dabac1fbdb3f8615b3160da2e942f50b3f3c8045e523123679b08e460e1c65d",
+      "skillPath": ".agents/skills/solidcraft-ground-rules/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-kernel-rules": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "8e5ccfaabed375e2d15ce2f0756097a4a79f13abdf5f3771e56e641800f38633",
+      "skillPath": ".agents/skills/solidcraft-kernel-rules/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-layers": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "4f015e8626025d6dff5180be0a5553f4338802fbdcef62bfc668fee693721e38",
+      "skillPath": ".agents/skills/solidcraft-layers/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-mechanisms": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "115745280cc632fa30695aa1a1e82754b1a9a6e7e07a83e05384887a74db5834",
+      "skillPath": "skills/solidcraft-mechanisms/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-modeling": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "00d0ab8ef6955ded70ff38c8bf685c573aa1f954cacca2cda90c635c64e44c29",
+      "skillPath": "skills/solidcraft-modeling/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-modernize": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "7930c3046c6c347edd7b08f569006fd2d2af9b06a2eab317eba3601d1915b751",
+      "skillPath": ".agents/skills/solidcraft-modernize/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-packaging": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "85b8db43def0ef3677f70337e177a21adffe848fad35dd1969bf145021bc5655",
+      "skillPath": ".agents/skills/solidcraft-packaging/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-performance": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "600deb22559337d2851ce49810dfd9561a7a6dab9d11c647051cfe7dbb01ea3b",
+      "skillPath": ".agents/skills/solidcraft-performance/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-plugins": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "3163220a1afe86f1f68dfcaef617330b16b517e4002cd991d0d9b958d2ffe0c2",
+      "skillPath": "skills/solidcraft-plugins/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-preferences": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "c337b0c91ee3925449fb376d4a1eca748c8155749e75919f57fe7fd8c8ecf32a",
+      "skillPath": ".agents/skills/solidcraft-preferences/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-reporting": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "36747a3f42a11c8e6686f1a26dc4009bf6ea0d73f54d3bf01786cec20ebea448",
+      "skillPath": "skills/solidcraft-reporting/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-repro-first": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "f1279b5d4adf39e02569849e1b133f10b0ac18cd36aeda0af70ef24a24ca5189",
+      "skillPath": ".agents/skills/solidcraft-repro-first/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-shared-controls": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "0b993ecc004b2fe968f9b26ff02256941bf76097836ade5fe1aec4d79957268d",
+      "skillPath": ".agents/skills/solidcraft-shared-controls/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-sheetmetal": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "9f48a252f8b2b2a337729cc37ffea85ce10eaece9ade0a3a79e64538a5551202",
+      "skillPath": "skills/solidcraft-sheetmetal/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-takeover": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "dd7ecd98d76d1e66a583b95fb3b025ebee2743e9a396dbeb1866497c9b897e3f",
+      "skillPath": ".agents/skills/solidcraft-takeover/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-tests": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "8729998aa1fcf4f2d5683220ecac64cd266c2f70165633dc2d378c773b4afbf7",
+      "skillPath": ".agents/skills/solidcraft-tests/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-ui": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "f3f358520f6841ebaa3af7b747851698e4db7cfe2883edda27f5afa2893c4bfb",
+      "skillPath": ".agents/skills/solidcraft-ui/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
+    "solidcraft-ui-text": {
+      "commit": "e158204127d3828830406803495a76087d6d5e4c",
+      "computedHash": "5428ac3a9988980270a99286482a5f49ba52f75bfc5d91a4a97b6257e26a2116",
+      "skillPath": ".agents/skills/solidcraft-ui-text/SKILL.md",
+      "source": "tangency-labs/solidcraft",
+      "sourceType": "github"
+    },
     "sound-effects": {
       "computedHash": "",
       "skillPath": "skills/sound-effects/SKILL.md",
