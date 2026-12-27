@@ -1,7 +1,6 @@
 # 통합 규칙 v1.1 (2026-12-28)
 
-**새 방은 첫 작업 전에 최신본인지 본다.** 아래 명령의 버전이 위 제목과 다르면 그 주소의 전체 내용을 읽고 따른다. 안 열리면 지금 이 내용대로 한다.
-`curl -fsSL --max-time 15 https://raw.githubusercontent.com/jyk1021-yong/yong-c-skills-/claude/affectionate-brahmagupta-jnkmlg/unified-rules.md | head -1`
+**새 방은 첫 작업 전에 `bash ~/.claude/rules-update.sh`를 한 번 돌린다.** 나온 버전이 위 제목과 다르면 `~/.claude/CLAUDE.md`를 다시 읽고 따른다. 그 파일이 없거나 못 받으면 지금 이 내용대로 한다.
 
 모든 작업 방에서 쓰는 규칙이다. 저장소에 전용 규칙이 있으면 **전용 규칙이 먼저**다.
 
