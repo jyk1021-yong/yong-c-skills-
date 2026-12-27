@@ -10,9 +10,9 @@ for d in "$ROOT"/*/; do
   [ "$d" -ef "$SRC" ] || cp "$SRC/unified-rules.md" "$d/unified-rules.md"
   f="$d/CLAUDE.md"
   if ! grep -q '통합규칙:시작' "$f" 2>/dev/null; then
-    { cat "$SRC/tools/rules-block.md"; [ -f "$f" ] && { echo; cat "$f"; }; } > "$f.new" && mv "$f.new" "$f"
+    { cat "$SRC/tools/rules-block.md"; if [ -f "$f" ]; then echo; cat "$f"; fi; } > "$f.new" && mv "$f.new" "$f"
   fi
-  git -C "$d" add unified-rules.md CLAUDE.md
+  git -C "$d" add unified-rules.md CLAUDE.md || { echo "담기 실패: $r"; continue; }
   [ "$d" -ef "$SRC" ] && git -C "$d" add tools/sync-rules.sh tools/rules-block.md
   if git -C "$d" diff --cached --quiet; then echo "그대로: $r"; else git -C "$d" commit -q -m "$MSG" || { echo "커밋 실패: $r"; continue; }; fi
   timeout 60 git -C "$d" push -q -u origin "$BR" && echo "올림: $r $(git -C "$d" rev-parse --short HEAD)" || echo "올리기 실패: $r"
