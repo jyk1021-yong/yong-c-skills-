@@ -540,6 +540,13 @@
       "source": "anthropics/claude-plugins-official",
       "sourceType": "github"
     },
+    "claude绘图": {
+      "commit": "6af36dc717b63d6ddafb54d2eaa120cacd99ab4d",
+      "computedHash": "cc2626f711c9604c5ec5c73c4e4cf01ef342a1899c2853f2adf1770dc6a9ced1",
+      "skillPath": "SKILL.md",
+      "source": "cloveric/claude-drawing-skill",
+      "sourceType": "github"
+    },
     "click-path-audit": {
       "computedHash": "",
       "skillPath": "skills/click-path-audit/SKILL.md",
@@ -1851,6 +1858,13 @@
       "computedHash": "",
       "skillPath": "plugin/skills/how-it-works/SKILL.md",
       "source": "thedotmack/claude-mem",
+      "sourceType": "github"
+    },
+    "huashu-art-motion": {
+      "commit": "c55891be984aed48fa687809f2e3859382e2cf8d",
+      "computedHash": "a0ad156be24ac63aea279dfd7b99f81e3b89cf42d5388cd97ee841615ab7a712",
+      "skillPath": "SKILL.md",
+      "source": "alchaincyf/huashu-art-motion",
       "sourceType": "github"
     },
     "i18n-sync": {
@@ -4324,6 +4338,13 @@
       "computedHash": "",
       "skillPath": "skills/voice-of-customer-miner/SKILL.md",
       "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "vox-director": {
+      "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+      "computedHash": "5fa03a2b8837d753dcbdba0ea707369d2de107ac1f53a894c53fa3c7b8fbbbea",
+      "skillPath": "SKILL.md",
+      "source": "Alisa0808/vox-director",
       "sourceType": "github"
     },
     "vp-cpo-readiness-advisor": {
